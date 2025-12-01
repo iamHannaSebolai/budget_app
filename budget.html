@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="budget.css">
+    </head>
+    <body>
+        <nav>
+            <h1>Buget Application</h1>
+        </nav>
+
+        <!----**********section 1 - display amounts *************-->
+        <section class="sec1">
+
+            <div class="sec1-top">
+                <!---====total income====--->
+                <div class="income">
+                    <h2>Total Income</h1>
+                    <p id="income"></p>
+                </div>
+                <!---====total exchange====--->
+                <div class="expense">
+                    <h2>Total expense </h1>
+                    <p id="expense"></p>
+                </div>
+            </div>
+            
+            <!---====net income====--->
+            <div class="net">
+                <h2>Net Income</h1>
+                <p id="net_income"></p>
+            </div>
+        </section>
+        <!---+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+
+
+        <!----**********section 2 - select items *************-->
+        <section class="sec2">
+            <!---====input item====--->
+            <div class="item">
+                <p>Enter an item</p>
+                <input type="text" placeholder="Enter an item" id="item">
+            </div>
+            <!---====enter amount====--->
+            <div class="amount">
+                <p>Enter item amount</p>
+                <input type="number" placeholder="Enter item amount" id="amount">
+            </div>
+            <!---====categorise item====--->
+            <div class="categorise">
+                <p>Select item category</p>
+                <select id="category" name="Dropdown" >
+                    <option>--Select category--</option>
+                    <option value="Income">Income</option>
+                    <option value="Expenses">Expenses</option>
+                </select>
+            </div>
+            
+        </section>
+       
+         <!---+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+
+
+        <!----**********section 3 - add items *************-->
+        <section class="sec3">
+                <button  type="submit" id="displayButton" onclick="disValue()"> Add </button>
+        </section>
+         <!---+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+
+
+        <!----**********section 4 - display items *************-->
+        <section class="sec4">
+            <!---====display items with amount and category====--->
+            <div class="display1" id="display">
+                <!--<p ></p>--->
+                 <!--<p ></p>--->
+                
+            </div>
+        </section>
+        
+
+        <script src="budget.js"></script>
+    </body>
+</html>

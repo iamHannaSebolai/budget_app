@@ -1,0 +1,156 @@
+/**--===---++Font Family++--===----**/
+@font-face {
+    font-family: Mozilla;
+    src: url("./font/static/MozillaHeadline-Regular.ttf");
+}
+
+@font-face {
+    font-family: Mozilla1;
+    src: url("./font/static/MozillaHeadline-Bold.ttf");
+}
+
+@font-face {
+    font-family: Mozilla2;
+    src: url("./font/static/MozillaHeadline-ExtraLight.ttf");
+}
+/*++++++++++++++++++++++++++++++++++++++++++++++++++++++*/
+
+/**--===---++Root++--===----**/
+:root{
+    /*---primary colours---*/
+    --soft-red: hsl(5,85%,63%);
+    /*---neutral colours---*/
+    --off-white: hsl(36,100%,99%);
+    --grayish-blue: hsl(233,8%,79%);
+    --dark-gray-blue: hsl(236,13%,42%);
+    --dark-blue: hsl(240,100%,5%);
+}
+
+/*++++++++++++++++++++++++++++++++++++++++++++++++++++++*/
+
+/**--===---++Body++--===----**/
+body{
+    background-color: var(--off-white);
+    font-family: Mozilla;
+    font-size: 16px;
+   
+}
+h2{
+    color: var(--dark-blue);
+    font-size: 28px;
+}
+/*++++++++++++++++++++++++++++++++++++++++++++++++++++++*/
+
+/**--===---++Navigation Bar++--===----**/
+nav{
+    font-size: 36px;
+    text-align: center;
+    color: var(--soft-red);
+}
+p{
+    color: var(--dark-blue);
+    font-family: Mozilla1;
+    font-size: 18px;
+}
+/*++++++++++++++++++++++++++++++++++++++++++++++++++++++*/
+
+/**--===---++Section1 - display amounts++--===----**/
+.sec1{
+    /*border: solid red;*/
+   
+    height: 30vh;
+}
+.sec1-top{
+    display: flex;
+    justify-content: space-around;
+    height: 15vh;
+}
+/*---total income---*/
+.income{
+    border: 2px solid black;
+    width:40%;
+    text-align: center;
+}
+/*---total exchange---*/
+.expense{
+    border: 2px solid black;
+    width:40%;
+    text-align: center;
+}
+/*---net income---*/
+.net{
+    border: 2px solid black;
+    height: 10vh;
+    width: 70%;
+    text-align: center;
+    margin: 0 auto;
+    margin-top: 5vh;
+}
+/*++++++++++++++++++++++++++++++++++++++++++++++++++++++*/
+
+/**--===---++Section2 - select items++--===----**/
+.sec2{
+    /* border: solid blue;*/
+   
+    margin-top: 5vh;
+}
+/*---input items---*/
+.item{
+    border: 2px solid black;
+    height: 10vh;
+    width: 70%;
+    margin: 0 auto;
+    margin-top: 3vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+input{
+    font-size: 18px;
+    font-family: Mozilla1;
+}
+/*---enter amount---*/
+.amount{
+    border: 2px solid black;
+    height: 10vh;
+    width: 70%;
+    margin: 0 auto;
+    margin-top: 5vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+/*---categorise item---*/
+.categorise{
+    border: 2px solid black;
+    height: 10vh;
+    width: 70%;
+    margin: 0 auto;
+    margin-top: 5vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+select{
+    font-size: 18px;
+    font-family: Mozilla;
+}
+/*++++++++++++++++++++++++++++++++++++++++++++++++++++++*/
+
+/**--===---++Section3 - add amounts++--===----**/
+.sec3{
+    margin-top: 10vh;
+    
+}
+button{
+    padding: 20px 90px;
+    font-family: Mozilla;
+    font-size: 24px;
+    background-color: var(--dark-blue);
+    color: var(--off-white);
+}
+/*---add items---*/
+/*++++++++++++++++++++++++++++++++++++++++++++++++++++++*/
+
+/**--===---++Section4 - display items++--===----**/
+/*++++++++++++++++++++++++++++++++++++++++++++++++++++++*/
